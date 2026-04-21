@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaundryHub - Register</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="auth-body" data-page="register">
+  <div class="bubbles">
+  <span style="--i:1"></span>
+  <span style="--i:2"></span>
+  <span style="--i:3"></span>
+  <span style="--i:4"></span>
+  <span style="--i:5"></span>
+  <span style="--i:6"></span>
+  <span style="--i:7"></span>
+  <span style="--i:8"></span>
+  <span style="--i:9"></span>
+  <span style="--i:10"></span>
+  <span style="--i:11"></span>
+  <span style="--i:12"></span>
+</div>
+  <div class="auth-wrapper">
+    <section class="auth-hero">
+      <div class="brand-pill">
+        <span class="icon">✨</span>
+        <span>Registrasi Admin Laundry</span>
+      </div>
+
+      <h1>Buat akun admin laundry baru.</h1>
+
+      <p>
+        Halaman ini digunakan untuk pendaftaran akun admin laundry agar dapat login
+        dan mengelola operasional sistem pada dashboard.
+      </p>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Role Admin Laundry</h3>
+          <p>Dapat login dan mengelola data operasional pada dashboard sistem.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Akses Dashboard</h3>
+          <p>Akun admin dipakai untuk pengelolaan sistem internal LaundryHub.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Validasi Form</h3>
+          <p>Konfirmasi password dan data wajib telah disiapkan agar proses registrasi berjalan dengan baik.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Registrasi Akun</h3>
+          <p>Gunakan halaman ini untuk membuat akun admin laundry pada sistem LaundryHub.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h2>Register</h2>
+          <p>Isi form berikut untuk membuat akun admin laundry baru pada sistem LaundryHub.</p>
+        </div>
+
+        <div id="registerFeedback"></div>
+
+        <form id="registerForm" class="form-stack">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Nama lengkap</label>
+              <input class="input" id="name" name="name" type="text" placeholder="Nama lengkap" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" placeholder="nama@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Nomor telepon</label>
+              <input class="input" id="phone" name="phone" type="text" placeholder="08xxxxxxxxxx" required>
+            </div>
+            <div class="field">
+              <label for="registerRole">Daftar sebagai</label>
+              <input class="input" id="registerRoleText" type="text" value="Admin Laundry" readonly>
+              <input type="hidden" id="registerRole" name="role" value="admin">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="password-wrapper">
+                <input class="input password-input" id="password" name="password" type="password" placeholder="Minimal 8 karakter" required>
+                <button type="button" class="password-toggle" data-target="password" aria-label="Tampilkan password">👁</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="confirmPassword">Konfirmasi password</label>
+              <div class="password-wrapper">
+                <input class="input password-input" id="confirmPassword" name="confirmPassword" type="password" placeholder="Ulangi password" required>
+                <button type="button" class="password-toggle" data-target="confirmPassword" aria-label="Tampilkan password">👁</button>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Buat akun</button>
+        </form>
+
+        <div class="auth-footer">
+          Sudah punya akun? <a href="index.html">Kembali ke login</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

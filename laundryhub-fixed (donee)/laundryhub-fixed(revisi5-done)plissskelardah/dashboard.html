@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaundryHub - Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="app-body">
+  <div id="appShell" class="app-shell">
+    <div id="sidebarOverlay" class="sidebar-overlay" data-action="close-sidebar"></div>
+
+    <aside id="appSidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="logo">LH</div>
+        <div>
+          <h1>LaundryHub</h1>
+          <p>Sistem Manajemen Laundry</p>
+        </div>
+      </div>
+
+      <div id="userCard" class="user-card"></div>
+
+      <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-note">
+          Gunakan tombol reset demo untuk mengembalikan data ke kondisi awal bila ingin menguji flow lagi dari awal.
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary" type="button">Logout</button>
+        <button id="resetDemoBtn" class="btn btn-ghost" type="button">Reset Data Demo</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button
+            id="sidebarToggle"
+            class="sidebar-toggle"
+            type="button"
+            aria-label="Buka menu sidebar"
+            aria-controls="appSidebar"
+            aria-expanded="false"
+            data-action="toggle-sidebar"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div>
+            <h2 id="pageTitle">Dashboard</h2>
+            <p id="pageDescription">Kelola seluruh fitur utama aplikasi laundry dari satu tempat.</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+         <label class="search-box">
+  <i data-lucide="search"></i>
+  <input id="globalSearch" type="text" placeholder="Search">
+</label>
+        </div>
+      </header>
+
+      <section id="appView"></section>
+    </main>
+  </div>
+
+  <div id="modalRoot" class="modal-root"></div>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

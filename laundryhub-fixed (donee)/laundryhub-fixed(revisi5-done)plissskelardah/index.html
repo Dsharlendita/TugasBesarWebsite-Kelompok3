@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaundryHub - Login</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="auth-body" data-page="login">
+<div class="bubbles">
+  <span style="--i:1"></span>
+  <span style="--i:2"></span>
+  <span style="--i:3"></span>
+  <span style="--i:4"></span>
+  <span style="--i:5"></span>
+  <span style="--i:6"></span>
+  <span style="--i:7"></span>
+  <span style="--i:8"></span>
+  <span style="--i:9"></span>
+  <span style="--i:10"></span>
+  <span style="--i:11"></span>
+  <span style="--i:12"></span>
+</div>
+
+  <div class="auth-wrapper">
+    <section class="auth-hero">
+  <div class="brand-pill">
+    <span class="icon">🧺</span>
+    <span>LaundryHub</span>
+  </div>
+
+  <h1>Kelola bisnis laundry lebih mudah, cepat, dan teratur.</h1>
+
+  <p>
+  Pantau transaksi, layanan, pickup, dan proses operasional laundry untuk kebutuhan
+  admin serta pemilik laundry dalam satu sistem yang praktis dan terintegrasi.
+</p>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <h3>Kelola Operasional Laundry</h3>
+      <p>Atur data layanan, transaksi, pickup, dan aktivitas laundry secara lebih rapi.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Akses Admin & Pemilik</h3>
+      <p>Website difokuskan untuk pengelolaan internal admin dan pemilik laundry.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Monitoring Transaksi</h3>
+      <p>Semua transaksi dan proses laundry dapat dipantau dalam satu dashboard yang terstruktur.</p>
+    </article>
+
+    <article class="feature-card">
+      <h3>Kontrol Layanan</h3>
+      <p>Membantu admin dan pemilik laundry mengelola layanan dengan lebih cepat dan tertata.</p>
+    </article>
+  </div>
+</section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h2>Login</h2>
+          <p>Silakan masuk menggunakan akun Anda untuk mengakses dashboard sistem.</p>
+        </div>
+
+        <div id="loginFeedback"></div>
+
+        <form id="loginForm" class="form-stack">
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="nama@email.com" required>
+          </div>
+
+          <div class="field">
+  <label for="password">Password</label>
+  <div class="password-wrapper">
+    <input class="input password-input" id="password" name="password" type="password" placeholder="Masukkan password" required>
+    <button type="button" class="password-toggle" data-target="password" aria-label="Tampilkan password">👁</button>
+  </div>
+</div>
+
+          <div class="auth-actions">
+            <label class="checkbox">
+              <input type="checkbox" name="rememberMe">
+              <span>Ingat saya</span>
+            </label>
+            <a href="forgot-password.html">Lupa password?</a>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Masuk ke dashboard</button>
+        </form>
+
+        <div class="auth-footer">
+          Belum punya akun ? <a href="register.html">Daftar sekarang</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
